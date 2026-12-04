@@ -37,4 +37,4 @@ Se conservan las preguntas, estilos y tres paneles originales. No hay rutas ni m
 
 ## Declaración de uso de IA
 
-Se uzo la ia para la creacion de css y tambien puedo epxlicar mi codigo
+Se uzo la ia para la creacion de css y tambien puedo explicar mi codigo
