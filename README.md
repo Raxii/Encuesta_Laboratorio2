@@ -23,7 +23,7 @@ Abrir la URL que indica Vite (habitualmente http://localhost:5173).
 - 03-11: Panel genera su identificador con useId y conserva su nombre accesible.
 - 03-12/13: comprobaciones manuales con Elements y React Developer Tools pendientes.
 
-Se conservan las preguntas, estilos y tres paneles originales. No hay rutas ni map. Registro y Administración siguen siendo formularios visuales, sin funcionalidad nueva.
+Se conservan las preguntas, estilos y tres paneles originales. No hay rutas ni map. Registro y Administración siguen siendo formularios visuales, sin funcionalidad nuevas.
 
 ## Pruebas manuales pendientes
 
@@ -37,4 +37,4 @@ Se conservan las preguntas, estilos y tres paneles originales. No hay rutas ni m
 
 ## Declaración de uso de IA
 
-Se uzo la ia para la creacion de css y tambien puedo explicar mi codigo
+Se uzo la ia para la creacion de css y tambien puedo explicar mi codigo 
