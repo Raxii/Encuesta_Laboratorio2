@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.45;
+  background: #f3f5f8;
+  color: #243247;
+}
+header, footer {
+  background: #193b63;
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+}
+h1 { margin: 0; font-size: 1.7rem; }
+main { max-width: 760px; margin: 20px auto; padding: 0 16px; }
+.panel {
+  background: #fff;
+  border: 1px solid #d2dbe5;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+h2 { margin: 0 0 12px; font-size: 1.25rem; color: #193b63; }
+.form-group { margin-bottom: 12px; }
+.form-group label { display: block; margin-bottom: 4px; font-weight: bold; }
+input[type="text"], input[type="email"], select, textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #8b99aa;
+  border-radius: 5px;
+  padding: 8px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+}
+textarea { resize: vertical; }
+button {
+  background: #193b63;
+  color: white;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 5px;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #285584; }
+:focus-visible { outline: 3px solid #2563a6; outline-offset: 3px; }
+.hint { color: #526174; font-size: .9rem; margin: 5px 0 8px; }
+.question-card { min-width: 0; border: 1px solid #b7c4d3; border-radius: 6px; padding: 12px; margin: 0 0 12px; }
+.question-card:last-child { margin-bottom: 0; }
+legend { font-weight: bold; padding: 0 5px; max-width: 100%; }
+.choice-option { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.choice-option input { margin: 0; }
+.choice-option label { cursor: pointer; }
+footer p { margin: 0; font-size: .9rem; }
+
+button:disabled { background: #718096; cursor: not-allowed; }
+header p { margin: 8px 0 0; }
